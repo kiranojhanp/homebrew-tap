@@ -1,8 +1,8 @@
 class Neatfolder < Formula
   desc "Organize files into folders by type, name, date or size"
   homepage "https://github.com/kiranojhanp/neatfolder"
-  url "https://github.com/kiranojhanp/neatfolder/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "140f5ba36efede1ee1bc47ebe25bbed6e3ec34338764c49ea7bbedffc89882cb"
+  url "https://github.com/kiranojhanp/neatfolder/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "f435f943ea7010bf429f82c8cb0f089bc8d240b48c464acdcfe63e0fb6153e44"
   license "MIT"
   head "https://github.com/kiranojhanp/neatfolder.git", branch: "main"
 
