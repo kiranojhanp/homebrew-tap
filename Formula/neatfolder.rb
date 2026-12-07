@@ -10,7 +10,6 @@ class Neatfolder < Formula
 
   def install
     ldflags = %W[
-      -s -w
       -X main.version=#{version}
       -X main.commit=homebrew
     ]
